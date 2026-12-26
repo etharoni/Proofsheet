@@ -4,7 +4,9 @@ Which one was “the boat photo”? If you’ve ever sent someone a folder of 20
 
 Proofsheet puts your photos on a grid with a filename, date, or short note under each one. You can print the sheet or send a PDF that lets people check off their favorites. It runs offline on 64-bit Windows. Your photos stay on your computer.
 
-[Download the portable ZIP](Proofsheet-portable.zip?raw=true) · [See a sample PDF](dist/Amalfi%20Coast.pdf) · [Read the test results](REVIEW.md) · [☕ Buy me a coffee on PayPal](https://www.paypal.com/ncp/payment/PU55X8WMH8ECS)
+[Download the portable ZIP](Proofsheet-portable.zip?raw=true) · [See a sample PDF](dist/Amalfi%20Coast.pdf) · [Read the test results](REVIEW.md)
+
+[![Buy Me a Coffee on PayPal](assets/coffee.svg)](https://www.paypal.com/ncp/payment/PU55X8WMH8ECS "Support Proofsheet on PayPal")
 
 ![Proofsheet showing twelve photos from the Amalfi Coast on a single page](assets/Proofsheet-preview.png)
 
