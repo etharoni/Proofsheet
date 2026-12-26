@@ -53,8 +53,6 @@ The first command builds a standalone executable in `work\release`. To update th
 
 The tests write examples to `work\checks`. To compare the PDF pages with the exported images and check that form selections survive a save, run `python tests/verify_pdf.py --proofs`. This optional check uses Python 3, pypdf 6, Pillow, and Poppler’s `pdftoppm`.
 
-For public releases, see [Signing a Windows release](SIGNING.md).
-
 ## Where the idea came from
 
 A few Reddit threads kept coming back to the same small frustrations. People wanted to [print a contact sheet without Windows hanging](https://www.reddit.com/r/techsupport/comments/1wubtdu/windows_11_will_not_print_contact_sheet_of_photos/), [show dates without renaming every photo](https://www.reddit.com/r/WindowsHelp/comments/1g6vihw/printing_photos_as_a_contact_sheet_but_with_dates/), or [put a job reference at the bottom of each page](https://www.reddit.com/r/digiKam/comments/1qadwx5/ability_to_place_a_footer_on_create_print_contact/). Those were the starting points for Proofsheet.
