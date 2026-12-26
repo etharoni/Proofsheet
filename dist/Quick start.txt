@@ -1,0 +1,24 @@
+PROOFSHEET 1.0.1
+Windows x64  |  Offline photo contact sheets
+
+Open Proofsheet.exe. The twelve travel images are a built-in example.
+
+1. Choose Use my photos or drop a local folder on the page. The first
+   import replaces the example. Ctrl+N starts with a blank sheet.
+2. In Layout, choose Fit for the full photo or Fill for even edges.
+   Double-click a photo to adjust the crop in Fill mode or add a note.
+3. Choose Labels for filenames, dates, notes, a title and a footer.
+   Check the title before sharing. It can come from your folder name.
+4. Ctrl+E exports a PDF, JPEG or PNG. Ctrl+S saves an editable project.
+   Keep the original pictures in place. Projects store links to them.
+
+To try a client review, open Amalfi Coast.pdf in a PDF viewer that supports
+forms. Mark favorite photos and save a copy. The boxes are independent of
+stars in the editor. You can print the sheet and mark the boxes by hand.
+
+To edit this example, drag Amalfi Coast.proofsheet into the window or
+press Ctrl+O. It uses pictures already inside Proofsheet.exe.
+
+Press F1 for keyboard shortcuts and supported formats. Each project holds
+up to 500 local images. For cloud or linked folders, use plain local copies.
+The app uses the Windows .NET Framework and has no installer.
